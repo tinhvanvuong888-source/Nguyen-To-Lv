@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyên tố Lv (Livermorium)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Các style giống như trên */
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Nguyên tố Lv – Livermorium</h1>
+    <div class="symbol-box">Lv</div>
+
+    <table>
+        <tr><th>Tên tiếng Việt</th><td>Líp vơ mô ri um</td></tr>
+        <tr><th>Tên tiếng Anh</th><td>Livermorium</td></tr>
+        <tr><th>Phiên âm</th><td>/ˌlɪvərˈmɔːriəm/</td></tr>
+        <tr><th>Số thứ tự ô</th><td>116</td></tr>
+        <tr><th>Nguyên tử khối</th><td>293</td></tr>
+        <tr><th>Độ âm điện</th><td>—</td></tr>
+        <tr><th>Nhóm</th><td>VIA (Nhóm A)</td></tr>
+        <tr><th>Chu kì</th><td>7</td></tr>
+        <tr><th>Cấu hình electron</th><td>1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s² 4d¹⁰ 5p⁶ 6s² 4f¹⁴ 5d¹⁰ 6p⁶ 7s²</td></tr>
+        <tr><th>Số oxi hoá</th><td>+2, +4, +6</td></tr>
+        <tr>
+            <th>Tính chất vật lý</th>
+            <td>
+                • Livermorium là một nguyên tố tổng hợp, không tồn tại trong tự nhiên.<br>
+                • Nó có thể là một chất rắn ở nhiệt độ thường.<br>
+                • Dự đoán có tính chất tương tự các nguyên tố nhóm VIA.
+            </td>
+        </tr>
+
+        <tr>
+            <th>Tính chất hóa học</th>
+            <td>
+                • Chưa có đầy đủ thông tin về các phản ứng hóa học.<br>
+                • Dự đoán sẽ có tính chất hóa học giống với Poloni và Telua.
+            </td>
+        </tr>
+
+        <tr>
+            <th>Ứng dụng</th>
+            <td>
+                • Hiện tại, Livermorium chủ yếu được nghiên cứu trong các thí nghiệm hạt nhân.
+            </td>
+        </tr>
+
+        <tr>
+            <th>Phương trình phản ứng</th>
+            <td>
+                — (Không có phản ứng thực tế, vì Livermorium là nguyên tố tổng hợp)
+            </td>
+        </tr>
+    </table>
+
+    <div class="btn-box">
+        <button onclick="speak('Líp vơ mô ri um', 'vi-VN')">Phát âm Tiếng Việt</button>
+        <button onclick="speak('Livermorium', 'en-US')">Phát âm Anh – Mỹ</button>
+        <button onclick="speak('Livermorium', 'en-GB')">Phát âm Anh – Anh</button>
+    </div>
+</div>
+
+<script>
+function speak(text, lang) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang;
+    speechSynthesis.speak(u);
+}
+</script>
+
+</body>
+</html>
